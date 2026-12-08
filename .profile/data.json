@@ -1,9 +1,9 @@
 {
- "key": "3c95216a",
+ "key": "f5a6a80c",
  "stars": 0,
  "contributions": 91,
  "repos": 18,
- "followers": 0,
+ "followers": 1,
  "languages": [
   [
    "C",
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 2
  },
  "pins": [],
