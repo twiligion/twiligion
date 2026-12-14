@@ -1,7 +1,7 @@
 {
- "key": "97572402",
+ "key": "104cf242",
  "stars": 0,
- "contributions": 96,
+ "contributions": 95,
  "repos": 19,
  "followers": 1,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
