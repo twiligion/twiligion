@@ -1,8 +1,8 @@
 {
- "key": "27c3487",
+ "key": "dc90b9eb",
  "stars": 0,
- "contributions": 96,
- "repos": 20,
+ "contributions": 98,
+ "repos": 21,
  "followers": 1,
  "languages": [
   [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 3,
     "day": 16,
     "today": true
    },
@@ -141,6 +141,15 @@
  },
  "pins": [],
  "all": [
+  {
+   "name": "minder",
+   "url": "https://github.com/twiligion/minder",
+   "text": "Clean-room freestanding C++17 Android Binder IPC driver.",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
   {
    "name": "TideWM",
    "url": "https://github.com/twiligion/TideWM",
