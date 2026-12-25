@@ -1,8 +1,8 @@
 {
- "key": "a03660a9",
+ "key": "830845a2",
  "stars": 0,
- "contributions": 104,
- "repos": 22,
+ "contributions": 105,
+ "repos": 23,
  "followers": 1,
  "languages": [
   [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 25,
     "today": true
    },
@@ -144,11 +144,20 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 2
  },
  "pins": [],
  "all": [
+  {
+   "name": "Serein",
+   "url": "https://github.com/twiligion/Serein",
+   "text": "Tiny, Performant & 100% Native client for Discord made in Rust",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
   {
    "name": "axiom",
    "url": "https://github.com/twiligion/axiom",
